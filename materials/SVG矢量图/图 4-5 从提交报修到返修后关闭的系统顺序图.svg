@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1118" viewBox="0 0 1000 1118"><title>从提交报修到返修后关闭的系统顺序图</title><rect width="100%" height="100%" fill="white"/>
+<rect x="13.5" y="12" width="169" height="66" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="98" y="45" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">师生报修人</text>
+<polyline points="98,78 98,1103" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<rect x="263.5" y="12" width="169" height="66" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="348" y="45" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">后勤管理员</text>
+<polyline points="348,78 348,1103" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<rect x="569" y="12" width="194" height="66" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="666" y="45" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">报修与派工系统</text>
+<polyline points="666,78 666,1103" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<rect x="821.5" y="12" width="169" height="66" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="906" y="45" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">维修人员</text>
+<polyline points="906,78 906,1103" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<rect x="659" y="120" width="14" height="43" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="98,120 649,120" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="659,120 649,115 649,125" fill="#000000" stroke="#000000" stroke-width="2.2"/>
+<rect x="289.25" y="89.69" width="178.5" height="24.62" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="378.5" y="102" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">1. UC-07  提交报修</text>
+<polyline points="659,163 98,163" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="108,168.2 98,163 108,157.8" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="309.38" y="134.27" width="138.25" height="23.46" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="378.5" y="146" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="18.5" font-weight="400" fill="#000000">BX-001  待受理</text>
+<rect x="659" y="210" width="14" height="43" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="348,210 649,210" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="659,210 649,205 649,215" fill="#000000" stroke="#000000" stroke-width="2.2"/>
+<rect x="414.25" y="179.69" width="178.5" height="24.62" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="503.5" y="192" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">2. UC-12  受理工单</text>
+<polyline points="659,253 348,253" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="358,258.2 348,253 358,247.8" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="471.75" y="224.27" width="63.5" height="23.46" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="503.5" y="236" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="18.5" font-weight="400" fill="#000000">待派工</text>
+<rect x="659" y="300" width="14" height="43" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="348,300 649,300" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="659,300 649,295 649,305" fill="#000000" stroke="#000000" stroke-width="2.2"/>
+<rect x="414.25" y="269.69" width="178.5" height="24.62" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="503.5" y="282" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">3. UC-14  人工派工</text>
+<polyline points="659,343 348,343" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="358,348.2 348,343 358,337.8" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="442.38" y="314.27" width="122.25" height="23.46" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="503.5" y="326" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="18.5" font-weight="400" fill="#000000">第 1 轮待接单</text>
+<rect x="659" y="390" width="14" height="43" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="906,390 683,390" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="673,390 683,395 683,385" fill="#000000" stroke="#000000" stroke-width="2.2"/>
+<rect x="719.75" y="359.69" width="139.5" height="24.62" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="789.5" y="372" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">4. UC-16  接单</text>
+<polyline points="673,433 906,433" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="896,427.8 906,433 896,438.2" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="757.75" y="404.27" width="63.5" height="23.46" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="789.5" y="416" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="18.5" font-weight="400" fill="#000000">维修中</text>
+<rect x="659" y="480" width="14" height="43" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="906,480 683,480" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="673,480 683,485 683,475" fill="#000000" stroke="#000000" stroke-width="2.2"/>
+<rect x="700.25" y="449.69" width="178.5" height="24.62" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="789.5" y="462" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">5. UC-19  提交完工</text>
+<polyline points="673,523 906,523" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="896,517.8 906,523 896,528.2" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="757.75" y="494.27" width="63.5" height="23.46" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="789.5" y="506" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="18.5" font-weight="400" fill="#000000">待验收</text>
+<rect x="659" y="570" width="14" height="43" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="98,570 649,570" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="659,570 649,565 649,575" fill="#000000" stroke="#000000" stroke-width="2.2"/>
+<rect x="221" y="539.69" width="315" height="24.62" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="378.5" y="552" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">6. UC-21  申请返修（灯光仍闪烁）</text>
+<polyline points="659,613 98,613" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="108,618.2 98,613 108,607.8" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="309.38" y="584.27" width="138.25" height="23.46" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="378.5" y="596" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="18.5" font-weight="400" fill="#000000">BX-001  待派工</text>
+<rect x="659" y="660" width="14" height="43" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="348,660 649,660" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="659,660 649,655 649,665" fill="#000000" stroke="#000000" stroke-width="2.2"/>
+<rect x="414.25" y="629.69" width="178.5" height="24.62" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="503.5" y="642" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">7. UC-15  改派工单</text>
+<polyline points="659,703 348,703" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="358,708.2 348,703 358,697.8" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="442.38" y="674.27" width="122.25" height="23.46" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="503.5" y="686" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="18.5" font-weight="400" fill="#000000">第 2 轮待接单</text>
+<rect x="659" y="750" width="14" height="43" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="906,750 683,750" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="673,750 683,755 683,745" fill="#000000" stroke="#000000" stroke-width="2.2"/>
+<rect x="719.75" y="719.69" width="139.5" height="24.62" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="789.5" y="732" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">8. UC-16  接单</text>
+<polyline points="673,793 906,793" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="896,787.8 906,793 896,798.2" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="757.75" y="764.27" width="63.5" height="23.46" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="789.5" y="776" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="18.5" font-weight="400" fill="#000000">维修中</text>
+<rect x="659" y="840" width="14" height="43" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="906,840 683,840" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="673,840 683,845 683,835" fill="#000000" stroke="#000000" stroke-width="2.2"/>
+<rect x="700.25" y="809.69" width="178.5" height="24.62" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="789.5" y="822" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">9. UC-19  提交完工</text>
+<polyline points="673,883 906,883" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="896,877.8 906,883 896,888.2" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="757.75" y="854.27" width="63.5" height="23.46" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="789.5" y="866" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="18.5" font-weight="400" fill="#000000">待验收</text>
+<rect x="659" y="930" width="14" height="43" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="98,930 649,930" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="659,930 649,925 649,935" fill="#000000" stroke="#000000" stroke-width="2.2"/>
+<rect x="283.5" y="899.69" width="190" height="24.62" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="378.5" y="912" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">10. UC-20  确认验收</text>
+<polyline points="659,973 98,973" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="108,978.2 98,973 108,967.8" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="346.75" y="944.27" width="63.5" height="23.46" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="378.5" y="956" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="18.5" font-weight="400" fill="#000000">待评价</text>
+<rect x="659" y="1020" width="14" height="43" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="98,1020 649,1020" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="659,1020 649,1015 649,1025" fill="#000000" stroke="#000000" stroke-width="2.2"/>
+<rect x="283.5" y="989.69" width="190" height="24.62" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="378.5" y="1002" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">11. UC-22  提交评价</text>
+<polyline points="659,1063 98,1063" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="108,1068.2 98,1063 108,1057.8" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="309.38" y="1034.27" width="138.25" height="23.46" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2"/>
+<text x="378.5" y="1046" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="18.5" font-weight="400" fill="#000000">BX-001  已关闭</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760"><title>申请返修的对象通信与编号消息</title><rect width="100%" height="100%" fill="white"/>
+<rect x="21" y="33" width="296" height="78" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="169" y="72" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="400" fill="#000000">ui : TicketPage</text>
+<rect x="21" y="382" width="296" height="80" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="169" y="422" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="400" fill="#000000">svc : TicketService</text>
+<polyline points="169,111 169,382" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="194,143 194,210" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="194,223 200.5,210 187.5,210" fill="#000000" stroke="#000000" stroke-width="2.2"/>
+<text x="211" y="184" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">1: rework(cmd)</text>
+<polyline points="143,326 143,245" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="136.24,258 143,245 149.76,258" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="128" y="270.37" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">1.6: 待派工</text>
+<text x="128" y="295.63" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">v + 1</text>
+<rect x="721.5" y="37" width="267" height="76" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="855" y="75" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">repo : TicketStore</text>
+<polyline points="317,392 408,392 408,75 721.5,75" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="476,58 689,58" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="699,58 689,53 689,63" fill="#000000" stroke="#000000" stroke-width="2"/>
+<text x="588" y="36" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">1.1: get(id)</text>
+<rect x="721.5" y="250" width="267" height="76" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="855" y="288" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">rule : OwnerPolicy</text>
+<polyline points="317,413 438,413 438,288 721.5,288" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="476,271 689,271" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="699,271 689,266 689,276" fill="#000000" stroke="#000000" stroke-width="2"/>
+<text x="588" y="249" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">1.2: check(actor, t)</text>
+<rect x="721.5" y="501" width="267" height="76" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="855" y="539" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">t : Ticket</text>
+<polyline points="317,436 438,436 438,539 721.5,539" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="476,522 689,522" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="699,522 689,517 689,527" fill="#000000" stroke="#000000" stroke-width="2"/>
+<text x="588" y="500" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">1.3: rework(reason)</text>
+<rect x="721.5" y="666" width="267" height="76" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="855" y="704" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">box : Inbox</text>
+<polyline points="169,462 169,704 721.5,704" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="476,687 699,687" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="689,681.8 699,687 689,692.2" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<text x="588" y="665" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">1.5: hint(eventId)</text>
+<polyline points="476,99 689,99" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="699,99 689,94 689,104" fill="#000000" stroke="#000000" stroke-width="2"/>
+<text x="588" y="123" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">1.4: saveIfVersion(t, v)</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1060" viewBox="0 0 1000 1060"><title>报修、受理与维修业务用例</title><rect width="100%" height="100%" fill="white"/>
+<rect x="156" y="6" width="688" height="1047" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="180" y="35" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">校园报修与派工管理系统</text>
+<ellipse cx="65" cy="484" rx="13" ry="13" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="65,497 65,530" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="39,508 91,508" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="45,554 65,530 85,554" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="65" y="576" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="700" fill="#000000">师生报修人</text>
+<polyline points="91,508 126,508 186,121" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="320" cy="121" rx="134" ry="35" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="320" y="110" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">UC-07  提交报修</text>
+<text x="320" y="135" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-TKT-001</text>
+<polyline points="91,508 126,508 186,258" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="320" cy="258" rx="134" ry="35" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="320" y="247" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">UC-09  查询进度</text>
+<text x="320" y="272" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-TKT-003</text>
+<polyline points="91,508 126,508 186,395" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="320" cy="395" rx="134" ry="35" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="320" y="384" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">UC-10  补充重提</text>
+<text x="320" y="409" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-TKT-004</text>
+<polyline points="91,508 126,508 186,532" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="320" cy="532" rx="134" ry="35" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="320" y="521" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">UC-11  撤销申请</text>
+<text x="320" y="546" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-TKT-005</text>
+<polyline points="91,508 126,508 186,669" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="320" cy="669" rx="134" ry="35" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="320" y="658" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">UC-20  确认验收</text>
+<text x="320" y="683" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-CHECK-001</text>
+<polyline points="91,508 126,508 186,806" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="320" cy="806" rx="134" ry="35" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="320" y="795" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">UC-21  申请返修</text>
+<text x="320" y="820" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-REPAIR-001</text>
+<polyline points="91,508 126,508 186,943" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="320" cy="943" rx="134" ry="35" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="320" y="932" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">UC-22  提交评价</text>
+<text x="320" y="957" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-RATE-001</text>
+<ellipse cx="680" cy="121" rx="129" ry="35" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="680" y="110" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">UC-08  上传图片</text>
+<text x="680" y="135" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-TKT-002</text>
+<polyline points="551,121 454,121" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="467,127.76 454,121 467,114.24" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="502" y="94" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">«extend»</text>
+<ellipse cx="935" cy="332" rx="13" ry="13" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="935,345 935,378" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="909,356 961,356" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="915,402 935,378 955,402" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="935" y="424" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="700" fill="#000000">后勤管理员</text>
+<polyline points="909,356 875,356 814,229" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="680" cy="229" rx="134" ry="35" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="680" y="218" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">UC-12  受理工单</text>
+<text x="680" y="243" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-DIS-001</text>
+<polyline points="909,356 875,356 814,330" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="680" cy="330" rx="134" ry="35" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="680" y="319" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">UC-13  退回补充</text>
+<text x="680" y="344" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-DIS-002</text>
+<polyline points="909,356 875,356 814,435" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="680" cy="435" rx="134" ry="35" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="680" y="424" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">UC-14  人工派工</text>
+<text x="680" y="449" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-DIS-003</text>
+<polyline points="909,356 875,356 814,575" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="680" cy="575" rx="134" ry="35" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="680" y="564" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">UC-15  改派工单</text>
+<text x="680" y="589" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-DIS-004</text>
+<polyline points="680,540 680,470" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="673.24,483 680,470 686.76,483" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="695" y="505" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">«include»</text>
+<ellipse cx="935" cy="782" rx="13" ry="13" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="935,795 935,828" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="909,806 961,806" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="915,852 935,828 955,852" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="935" y="874" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="700" fill="#000000">维修人员</text>
+<polyline points="909,806 875,806 821,681" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="680" cy="681" rx="141" ry="35" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="680" y="670" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">UC-16  接单</text>
+<text x="680" y="695" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-FIX-001</text>
+<polyline points="909,806 875,806 821,783" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="680" cy="783" rx="141" ry="35" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="680" y="772" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">UC-17  申请改派</text>
+<text x="680" y="797" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-FIX-002</text>
+<polyline points="909,806 875,806 821,887" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="680" cy="887" rx="141" ry="35" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="680" y="876" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">UC-18  登记用料与费用</text>
+<text x="680" y="901" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-FIX-003</text>
+<polyline points="909,806 875,806 821,989" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="680" cy="989" rx="141" ry="35" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="680" y="978" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">UC-19  提交完工</text>
+<text x="680" y="1003" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-FIX-004</text>
+</svg>

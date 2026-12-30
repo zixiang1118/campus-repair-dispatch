@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="768" viewBox="0 0 1000 768"><title>八周项目进度甘特图</title><rect width="100%" height="100%" fill="white"/>
+<rect x="5" y="6" width="987" height="754" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="279,6 279,760" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="5,63 992,63" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="141" y="34" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">工作包与里程碑</text>
+<text x="321.25" y="34" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="700" fill="#000000">第 1 周</text>
+<text x="405.75" y="34" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="700" fill="#000000">第 2 周</text>
+<polyline points="363.5,64 363.5,760" fill="none" stroke="#909090" stroke-width="1.15" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<text x="490.25" y="34" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="700" fill="#000000">第 3 周</text>
+<polyline points="448,64 448,760" fill="none" stroke="#909090" stroke-width="1.15" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<text x="574.75" y="34" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="700" fill="#000000">第 4 周</text>
+<polyline points="532.5,64 532.5,760" fill="none" stroke="#909090" stroke-width="1.15" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<text x="659.25" y="34" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="700" fill="#000000">第 5 周</text>
+<polyline points="617,64 617,760" fill="none" stroke="#909090" stroke-width="1.15" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<text x="743.75" y="34" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="700" fill="#000000">第 6 周</text>
+<polyline points="701.5,64 701.5,760" fill="none" stroke="#909090" stroke-width="1.15" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<text x="828.25" y="34" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="700" fill="#000000">第 7 周</text>
+<polyline points="786,64 786,760" fill="none" stroke="#909090" stroke-width="1.15" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<text x="912.75" y="34" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="700" fill="#000000">第 8 周</text>
+<polyline points="870.5,64 870.5,760" fill="none" stroke="#909090" stroke-width="1.15" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<text x="24" y="95" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20.5" font-weight="400" fill="#000000">1.1–1.2　调研与范围</text>
+<rect x="283.23" y="84" width="75.2" height="22" rx="0" fill="#c6c6c6" stroke="#000000" stroke-width="2.1"/>
+<text x="24" y="144" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20.5" font-weight="400" fill="#000000">2.1　用例与需求规格</text>
+<rect x="366.88" y="133" width="72.67" height="22" rx="0" fill="#c6c6c6" stroke="#000000" stroke-width="2.1"/>
+<polyline points="353.43,106 353.43,116 372.88,116 372.88,126" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polygon points="372.88,133 376.38,126 369.38,126" fill="#000000" stroke="#000000" stroke-width="1.7"/>
+<text x="24" y="193" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20.5" font-weight="700" fill="#000000">M1　需求冻结</text>
+<polygon points="448,180 461,193 448,206 435,193" fill="#000000" stroke="#000000" stroke-width="2.2"/>
+<polyline points="434.55,155 434.55,165 448,165 448,173" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polygon points="448,180 451.5,173 444.5,173" fill="#000000" stroke="#000000" stroke-width="1.7"/>
+<text x="24" y="242" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20.5" font-weight="400" fill="#000000">2.2　领域模型与字典</text>
+<rect x="453.07" y="231" width="35.49" height="22" rx="0" fill="#c6c6c6" stroke="#000000" stroke-width="2.1"/>
+<polyline points="448,206 448,216 459.07,216 459.07,224" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polygon points="459.07,231 462.57,224 455.57,224" fill="#000000" stroke="#000000" stroke-width="1.7"/>
+<text x="24" y="291" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20.5" font-weight="400" fill="#000000">3.1　模块与类设计</text>
+<rect x="494.48" y="280" width="36.33" height="22" rx="0" fill="#c6c6c6" stroke="#000000" stroke-width="2.1"/>
+<polyline points="483.56,253 483.56,263 500.48,263 500.48,273" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polygon points="500.48,280 503.98,273 496.98,273" fill="#000000" stroke="#000000" stroke-width="1.7"/>
+<text x="24" y="340" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20.5" font-weight="400" fill="#000000">3.2　交互与状态建模</text>
+<rect x="537.57" y="329" width="70.13" height="22" rx="0" fill="#c6c6c6" stroke="#000000" stroke-width="2.1"/>
+<polyline points="525.81,302 525.81,312 543.57,312 543.57,322" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polygon points="543.57,329 547.07,322 540.07,322" fill="#000000" stroke="#000000" stroke-width="1.7"/>
+<text x="24" y="389" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20.5" font-weight="700" fill="#000000">M2　设计定稿</text>
+<polygon points="617,376 630,389 617,402 604,389" fill="#000000" stroke="#000000" stroke-width="2.2"/>
+<polyline points="602.7,351 602.7,361 617,361 617,369" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polygon points="617,376 620.5,369 613.5,369" fill="#000000" stroke="#000000" stroke-width="1.7"/>
+<text x="24" y="438" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20.5" font-weight="400" fill="#000000">4.1　架构与质量场景</text>
+<rect x="622.91" y="427" width="38.02" height="22" rx="0" fill="#c6c6c6" stroke="#000000" stroke-width="2.1"/>
+<polyline points="617,402 617,412 628.91,412 628.91,420" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polygon points="628.91,427 632.41,420 625.41,420" fill="#000000" stroke="#000000" stroke-width="1.7"/>
+<text x="24" y="487" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20.5" font-weight="400" fill="#000000">4.2　界面原型</text>
+<rect x="664.32" y="476" width="33.8" height="22" rx="0" fill="#c6c6c6" stroke="#000000" stroke-width="2.1"/>
+<polyline points="655.94,449 655.94,459 670.32,459 670.32,469" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polygon points="670.32,476 673.82,469 666.82,469" fill="#000000" stroke="#000000" stroke-width="1.7"/>
+<text x="24" y="536" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20.5" font-weight="700" fill="#000000">M3　架构与原型定稿</text>
+<polygon points="701.5,523 714.5,536 701.5,549 688.5,536" fill="#000000" stroke="#000000" stroke-width="2.2"/>
+<polyline points="693.12,498 693.12,508 701.5,508 701.5,516" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polygon points="701.5,523 705,516 698,516" fill="#000000" stroke="#000000" stroke-width="1.7"/>
+<text x="24" y="585" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20.5" font-weight="400" fill="#000000">5.1　追踪与异常走查</text>
+<rect x="706.57" y="574" width="74.36" height="22" rx="0" fill="#c6c6c6" stroke="#000000" stroke-width="2.1"/>
+<polyline points="701.5,549 701.5,559 712.57,559 712.57,567" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polygon points="712.57,574 716.07,567 709.07,567" fill="#000000" stroke="#000000" stroke-width="1.7"/>
+<text x="24" y="634" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20.5" font-weight="400" fill="#000000">6.1　整合与排版</text>
+<rect x="789.38" y="623" width="75.2" height="22" rx="0" fill="#c6c6c6" stroke="#000000" stroke-width="2.1"/>
+<polyline points="775.93,596 775.93,606 795.38,606 795.38,616" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polygon points="795.38,623 798.88,616 791.88,616" fill="#000000" stroke="#000000" stroke-width="1.7"/>
+<text x="24" y="683" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20.5" font-weight="400" fill="#000000">6.2　演示与答辩准备</text>
+<rect x="873.03" y="672" width="71.83" height="22" rx="0" fill="#c6c6c6" stroke="#000000" stroke-width="2.1"/>
+<polyline points="859.58,645 859.58,655 879.03,655 879.03,665" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polygon points="879.03,672 882.53,665 875.53,665" fill="#000000" stroke="#000000" stroke-width="1.7"/>
+<text x="24" y="732" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20.5" font-weight="700" fill="#000000">M4　报告提交</text>
+<polygon points="955,719 968,732 955,745 942,732" fill="#000000" stroke="#000000" stroke-width="2.2"/>
+<polyline points="939.86,694 939.86,704 955,704 955,712" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polygon points="955,719 958.5,712 951.5,712" fill="#000000" stroke="#000000" stroke-width="1.7"/>
+</svg>

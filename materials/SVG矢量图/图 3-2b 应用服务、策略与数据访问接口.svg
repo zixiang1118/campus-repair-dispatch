@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1055" viewBox="0 0 1000 1055"><title>应用服务、策略与数据访问接口</title><rect width="100%" height="100%" fill="white"/>
+<rect x="11" y="13" width="282" height="185" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="152" y="33.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">«boundary»</text>
+<text x="152" y="62.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">TicketPage</text>
+<polyline points="11,83 293,83" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="23" y="104.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">− version: Integer</text>
+<polyline points="11,126 293,126" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="23" y="147.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ send(command)</text>
+<text x="23" y="176.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ refresh()</text>
+<rect x="362" y="13" width="276" height="301" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="500" y="33.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">«control»</text>
+<text x="500" y="62.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">TicketService</text>
+<polyline points="362,83 638,83" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="374" y="104.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">− policy: AccessPolicy</text>
+<text x="374" y="133.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">− store: TicketStore</text>
+<polyline points="362,155 638,155" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="374" y="176.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ submit(form)</text>
+<text x="374" y="205.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ dispatch(cmd)</text>
+<text x="374" y="234.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ reassign(cmd)</text>
+<text x="374" y="263.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ rework(cmd)</text>
+<text x="374" y="292.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ finish(cmd)</text>
+<rect x="707" y="13" width="282" height="214" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="848" y="33.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">«entity»</text>
+<text x="848" y="62.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">Ticket</text>
+<polyline points="707,83 989,83" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="719" y="104.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">− status: Status</text>
+<text x="719" y="133.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">− version: Integer</text>
+<polyline points="707,155 989,155" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="719" y="176.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ assign(worker)</text>
+<text x="719" y="205.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ rework(reason)</text>
+<rect x="11" y="409" width="282" height="113" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="152" y="429.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">«interface»</text>
+<text x="152" y="458.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">AccessPolicy</text>
+<polyline points="11,479 293,479" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="23" y="500.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ check(actor, ticket)</text>
+<rect x="362" y="409" width="276" height="142" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="500" y="429.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">«interface»</text>
+<text x="500" y="458.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">TicketStore</text>
+<polyline points="362,479 638,479" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="374" y="500.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ get(id)</text>
+<text x="374" y="529.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ saveIfVersion(t, v)</text>
+<rect x="707" y="409" width="282" height="113" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="848" y="429.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">«interface»</text>
+<text x="848" y="458.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">EventSink</text>
+<polyline points="707,479 989,479" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="719" y="500.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ hint(eventId)</text>
+<rect x="11" y="674" width="282" height="87" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="152" y="696" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">OwnerPolicy</text>
+<polyline points="11,718 293,718" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="23" y="739.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ check(actor, ticket)</text>
+<rect x="362" y="674" width="276" height="188" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="500" y="696" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">JdbcTicketStore</text>
+<polyline points="362,718 638,718" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="374" y="739.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">− db: DataSource</text>
+<polyline points="362,761 638,761" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="374" y="782.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ get(id)</text>
+<text x="374" y="811.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ saveIfVersion(t, v)</text>
+<text x="374" y="840.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ aggregate(filter)</text>
+<rect x="707" y="674" width="282" height="159" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="848" y="696" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">Inbox</text>
+<polyline points="707,718 989,718" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="719" y="739.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">− recipientId: Long</text>
+<polyline points="707,761 989,761" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="719" y="782.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ hint(eventId)</text>
+<text x="719" y="811.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ listMine()</text>
+<rect x="11" y="898" width="282" height="87" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="152" y="920" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">WorkerPolicy</text>
+<polyline points="11,942 293,942" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="23" y="963.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ check(actor, ticket)</text>
+<rect x="707" y="898" width="282" height="87" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="848" y="920" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">ReportQuery</text>
+<polyline points="707,942 989,942" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="719" y="963.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ summary(filter)</text>
+<polyline points="293,114 362,114" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="349,107.24 362,114 349,120.76" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="638,114 707,114" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="694,107.24 707,114 694,120.76" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="390,314 390,352 152,352 152,409" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="158.76,396 152,409 145.24,396" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="500,314 500,409" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="506.76,396 500,409 493.24,396" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="610,314 610,352 848,352 848,409" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="854.76,396 848,409 841.24,396" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="152,674 152,539.55" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polygon points="152,522 143.22,539.55 160.78,539.55" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="500,674 500,568.55" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polygon points="500,551 491.23,568.55 508.77,568.55" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="848,674 848,539.55" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polygon points="848,522 839.23,539.55 856.77,539.55" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="293,934 326,934 326,598 205,598 205,539.55" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polygon points="205,522 196.22,539.55 213.78,539.55" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<rect x="362" y="898" width="276" height="113" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="500" y="918.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">«interface»</text>
+<text x="500" y="947.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">ReportSource</text>
+<polyline points="362,968 638,968" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="374" y="989.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ aggregate(filter)</text>
+<polyline points="707,951 638,951" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="651,957.76 638,951 651,944.24" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="500,861 500,880.45" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polygon points="500,898 508.77,880.45 491.23,880.45" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+</svg>

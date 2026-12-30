@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650"><title>工作台与页面导航结构</title><rect width="100%" height="100%" fill="white"/>
+<rect x="312" y="12.5" width="376" height="65" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="500" y="45" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="24" font-weight="700" fill="#000000">P-11  登录与退出</text>
+<polyline points="500,77.5 500,119" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="126,119 874,119" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="126,119 126,157" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="12.5" y="157" width="227" height="62" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="126" y="188" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">师生报修人</text>
+<polyline points="20,219 20,525" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="20,276 42,276" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="42" y="242" width="196" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="140" y="263.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">P-01</text>
+<text x="140" y="288.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">报修表单</text>
+<polyline points="20,359 42,359" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="42" y="325" width="196" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="140" y="346.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">P-02</text>
+<text x="140" y="371.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">我的报修</text>
+<polyline points="20,442 42,442" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="42" y="408" width="196" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="140" y="429.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">P-03</text>
+<text x="140" y="454.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">工单详情与进度</text>
+<polyline points="20,525 42,525" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="42" y="491" width="196" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="140" y="512.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">P-04</text>
+<text x="140" y="537.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">验收评价</text>
+<polyline points="375,119 375,157" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="261.5" y="157" width="227" height="62" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="375" y="188" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">后勤管理员</text>
+<polyline points="269,219 269,359" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="269,276 291,276" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="291" y="242" width="196" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="389" y="263.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">P-05</text>
+<text x="389" y="288.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">受理与派工工作台</text>
+<polyline points="269,359 291,359" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="291" y="325" width="196" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="389" y="346.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">P-06</text>
+<text x="389" y="371.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">维修统计</text>
+<polyline points="625,119 625,157" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="511.5" y="157" width="227" height="62" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="625" y="188" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">维修人员</text>
+<polyline points="519,219 519,359" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="519,276 541,276" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="541" y="242" width="196" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="639" y="263.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">P-07</text>
+<text x="639" y="288.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">我的维修任务</text>
+<polyline points="519,359 541,359" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="541" y="325" width="196" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="639" y="346.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">P-08</text>
+<text x="639" y="371.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">维修处理与完工反馈</text>
+<polyline points="874,119 874,157" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="760.5" y="157" width="227" height="62" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="874" y="188" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">系统管理员</text>
+<polyline points="768,219 768,359" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="768,276 790,276" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="790" y="242" width="196" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="888" y="263.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">P-09</text>
+<text x="888" y="288.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">用户与角色管理</text>
+<polyline points="768,359 790,359" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="790" y="325" width="196" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="888" y="346.37" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">P-10</text>
+<text x="888" y="371.63" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">地点与维修类别维护</text>
+<rect x="12.5" y="567.5" width="975" height="67" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="500" y="601" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="400" fill="#000000">P-12  站内通知      /      角色工作台共用页头入口</text>
+</svg>

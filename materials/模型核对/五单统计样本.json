@@ -1,0 +1,37 @@
+[
+  {
+    "id": "BX-001",
+    "state": "已关闭",
+    "rounds": 2,
+    "reworks": 1,
+    "rating": 4
+  },
+  {
+    "id": "BX-002",
+    "state": "已关闭",
+    "rounds": 1,
+    "reworks": 0,
+    "rating": 5
+  },
+  {
+    "id": "BX-003",
+    "state": "已撤销",
+    "rounds": 0,
+    "reworks": 0,
+    "rating": null
+  },
+  {
+    "id": "BX-004",
+    "state": "待受理",
+    "rounds": 0,
+    "reworks": 0,
+    "rating": null
+  },
+  {
+    "id": "BX-005",
+    "state": "待受理",
+    "rounds": 0,
+    "reworks": 0,
+    "rating": null
+  }
+]

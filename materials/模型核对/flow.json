@@ -1,0 +1,187 @@
+{
+  "page": 3,
+  "user": "s",
+  "tickets": [
+    {
+      "id": "BX-001",
+      "owner": "s",
+      "loc": "教学楼 / B401",
+      "kind": "照明",
+      "desc": "教室靠窗一排照明灯不亮",
+      "contact": "林同学",
+      "phone": "00000000001",
+      "date": "2026-12-08",
+      "state": "已关闭",
+      "ver": 10,
+      "worker": "",
+      "rounds": [
+        {
+          "worker": "a",
+          "ended": true
+        },
+        {
+          "worker": "b",
+          "ended": true
+        }
+      ],
+      "done": [
+        {
+          "round": 1,
+          "result": "更换故障灯管并通电检查",
+          "cost": 18,
+          "worker": "a",
+          "material": "灯管 × 1 支",
+          "pics": [
+            "demo"
+          ]
+        },
+        {
+          "round": 2,
+          "result": "更换接线端子，复查灯光稳定",
+          "cost": 3,
+          "worker": "b",
+          "material": "接线端子 × 2 个",
+          "pics": [
+            "demo"
+          ]
+        }
+      ],
+      "log": [
+        {
+          "stamp": "08:00",
+          "act": "提交报修",
+          "reason": "教室靠窗一排照明灯不亮",
+          "user": "林同学",
+          "state": "待受理"
+        },
+        {
+          "stamp": "08:13",
+          "act": "受理工单",
+          "reason": "",
+          "user": "后勤值班员",
+          "state": "待派工"
+        },
+        {
+          "stamp": "08:26",
+          "act": "人工派工",
+          "reason": "第 1 轮 · 维修甲",
+          "user": "后勤值班员",
+          "state": "待接单"
+        },
+        {
+          "stamp": "08:39",
+          "act": "接单",
+          "reason": "",
+          "user": "维修甲",
+          "state": "维修中"
+        },
+        {
+          "stamp": "08:52",
+          "act": "提交完工",
+          "reason": "更换故障灯管并通电检查",
+          "user": "维修甲",
+          "state": "待验收"
+        },
+        {
+          "stamp": "09:05",
+          "act": "申请返修",
+          "reason": "靠窗一排灯光仍有闪烁",
+          "user": "林同学",
+          "state": "待派工"
+        },
+        {
+          "stamp": "09:18",
+          "act": "改派工单",
+          "reason": "第 2 轮 · 维修乙",
+          "user": "后勤值班员",
+          "state": "待接单"
+        },
+        {
+          "stamp": "09:31",
+          "act": "接单",
+          "reason": "",
+          "user": "维修乙",
+          "state": "维修中"
+        },
+        {
+          "stamp": "09:44",
+          "act": "提交完工",
+          "reason": "更换接线端子，复查灯光稳定",
+          "user": "维修乙",
+          "state": "待验收"
+        },
+        {
+          "stamp": "09:57",
+          "act": "确认验收",
+          "reason": "",
+          "user": "林同学",
+          "state": "待评价"
+        },
+        {
+          "stamp": "10:10",
+          "act": "提交评价",
+          "reason": "4 星",
+          "user": "林同学",
+          "state": "已关闭"
+        }
+      ],
+      "rating": {
+        "stars": 4,
+        "note": "返修后照明恢复正常"
+      },
+      "reworks": 1,
+      "photos": []
+    }
+  ],
+  "msgs": [
+    {
+      "to": "s",
+      "id": "BX-001",
+      "act": "提交完工",
+      "stamp": "09:44",
+      "state": "待验收",
+      "read": false
+    },
+    {
+      "to": "b",
+      "id": "BX-001",
+      "act": "改派工单",
+      "stamp": "09:18",
+      "state": "待接单",
+      "read": false
+    },
+    {
+      "to": "d",
+      "id": "BX-001",
+      "act": "申请返修",
+      "stamp": "09:05",
+      "state": "待派工",
+      "read": false
+    },
+    {
+      "to": "s",
+      "id": "BX-001",
+      "act": "提交完工",
+      "stamp": "08:52",
+      "state": "待验收",
+      "read": true
+    },
+    {
+      "to": "a",
+      "id": "BX-001",
+      "act": "人工派工",
+      "stamp": "08:26",
+      "state": "待接单",
+      "read": false
+    },
+    {
+      "to": "d",
+      "id": "BX-001",
+      "act": "提交报修",
+      "stamp": "08:00",
+      "state": "待受理",
+      "read": false
+    }
+  ],
+  "err": "评价已保存，工单已关闭。"
+}

@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1114" viewBox="0 0 1000 1114"><title>数据库实体与主外键关系</title><rect width="100%" height="100%" fill="white"/>
+<rect x="8" y="8" width="270" height="114" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="143" y="30" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">app_role</text>
+<polyline points="8,52 278,52" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="20" y="73" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">PK  code</text>
+<text x="20" y="101" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       name</text>
+<rect x="364" y="8" width="272" height="142" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="500" y="30" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">account</text>
+<polyline points="364,52 636,52" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="376" y="73" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">PK  id</text>
+<text x="376" y="101" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">FK  role_code</text>
+<text x="376" y="129" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       enabled</text>
+<rect x="722" y="8" width="270" height="142" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="857" y="30" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">place</text>
+<polyline points="722,52 992,52" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="734" y="73" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">PK  id</text>
+<text x="734" y="101" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">FK  parent_id</text>
+<text x="734" y="129" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       code, kind</text>
+<rect x="8" y="245" width="270" height="114" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="143" y="267" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">category</text>
+<polyline points="8,289 278,289" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="20" y="310" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">PK  id</text>
+<text x="20" y="338" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       name, enabled</text>
+<rect x="364" y="245" width="272" height="226" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="500" y="267" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">ticket</text>
+<polyline points="364,289 636,289" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="376" y="310" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">PK  id    UQ  no</text>
+<text x="376" y="338" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">FK  owner_id</text>
+<text x="376" y="366" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">FK  place_id</text>
+<text x="376" y="394" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">FK  category_id</text>
+<text x="376" y="422" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       status, version</text>
+<text x="376" y="450" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       submitted_at</text>
+<rect x="722" y="245" width="270" height="198" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="857" y="267" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">attachment</text>
+<polyline points="722,289 992,289" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="734" y="310" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">PK  id</text>
+<text x="734" y="338" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">FK  ticket_id</text>
+<text x="734" y="366" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">FK  completion_id</text>
+<text x="734" y="394" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       purpose, mime</text>
+<text x="734" y="422" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       content</text>
+<rect x="8" y="531" width="270" height="142" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="143" y="553" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">rating</text>
+<polyline points="8,575 278,575" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="20" y="596" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">PK, FK  ticket_id</text>
+<text x="20" y="624" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       stars, comment</text>
+<text x="20" y="652" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       rated_at</text>
+<rect x="364" y="531" width="272" height="198" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="500" y="553" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">assignment</text>
+<polyline points="364,575 636,575" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="376" y="596" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">PK  id</text>
+<text x="376" y="624" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">FK  ticket_id</text>
+<text x="376" y="652" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">FK  dispatcher_id</text>
+<text x="376" y="680" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">FK  worker_id</text>
+<text x="376" y="708" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       round_no, ended_at</text>
+<rect x="722" y="531" width="270" height="198" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="857" y="553" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">event_log</text>
+<polyline points="722,575 992,575" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="734" y="596" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">PK  id</text>
+<text x="734" y="624" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">FK  ticket_id</text>
+<text x="734" y="652" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">FK  actor_id</text>
+<text x="734" y="680" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       action, reason</text>
+<text x="734" y="708" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       from_state, to_state</text>
+<rect x="8" y="861" width="270" height="170" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="143" y="883" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">material</text>
+<polyline points="8,905 278,905" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="20" y="926" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">PK  id</text>
+<text x="20" y="954" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">FK  completion_id</text>
+<text x="20" y="982" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       name, qty, unit</text>
+<text x="20" y="1010" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       unit_price</text>
+<rect x="364" y="861" width="272" height="170" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="500" y="883" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">completion</text>
+<polyline points="364,905 636,905" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="376" y="926" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">PK  id</text>
+<text x="376" y="954" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">FK, UQ  assignment_id</text>
+<text x="376" y="982" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       result, finished_at</text>
+<text x="376" y="1010" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       cost</text>
+<rect x="722" y="861" width="270" height="170" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="857" y="883" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">notice</text>
+<polyline points="722,905 992,905" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="734" y="926" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">PK  id</text>
+<text x="734" y="954" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">FK  event_id</text>
+<text x="734" y="982" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">FK  recipient_id</text>
+<text x="734" y="1010" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">       read_at</text>
+<polyline points="278,60 364,60" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="295" y="39" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">1</text>
+<text x="339" y="39" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">N</text>
+<polyline points="500,150 500,245" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="480" y="170" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">1</text>
+<text x="480" y="225" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">N</text>
+<polyline points="854,150 854,196 584,196 584,245" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="835" y="168" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">1</text>
+<text x="604" y="224" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">N</text>
+<polyline points="278,301 364,301" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="294" y="279" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">1</text>
+<text x="344" y="279" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">N</text>
+<polyline points="636,301 722,301" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="654" y="279" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">1</text>
+<text x="704" y="279" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">N</text>
+<polyline points="364,408 141,408 141,531" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="343" y="386" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">1</text>
+<text x="107" y="507" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">0..1</text>
+<polyline points="500,471 500,531" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="481" y="486" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">1</text>
+<text x="481" y="515" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">N</text>
+<polyline points="636,415 680,415 680,616 722,616" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="655" y="393" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">1</text>
+<text x="701" y="593" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">N</text>
+<polyline points="500,729 500,861" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="481" y="748" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">1</text>
+<text x="468" y="836" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">0..1</text>
+<polyline points="364,955 278,955" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="343" y="931" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">1</text>
+<text x="300" y="931" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">N</text>
+<polyline points="854,729 854,861" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="834" y="748" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">1</text>
+<text x="834" y="836" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">N</text>
+</svg>

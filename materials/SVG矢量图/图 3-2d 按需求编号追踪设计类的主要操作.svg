@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="908" viewBox="0 0 1000 908"><title>按需求编号追踪设计类的主要操作</title><rect width="100%" height="100%" fill="white"/>
+<rect x="8" y="12" width="482" height="214" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="249" y="35" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">AuthService</text>
+<polyline points="8,58 490,58" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="21" y="85" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ login(id, password)</text>
+<text x="477" y="85" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-AUTH-001}</text>
+<text x="21" y="123" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ logout()</text>
+<text x="477" y="123" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-AUTH-002}</text>
+<text x="21" y="161" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ setEnabled(id, flag)</text>
+<text x="477" y="161" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-AUTH-003}</text>
+<text x="21" y="199" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ setRole(id, role)</text>
+<text x="477" y="199" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-AUTH-004}</text>
+<rect x="8" y="274.5" width="482" height="138" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="249" y="297.5" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">CatalogService</text>
+<polyline points="8,320.5 490,320.5" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="21" y="347.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ savePlace(data)</text>
+<text x="477" y="347.5" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-BASE-001}</text>
+<text x="21" y="385.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ saveCategory(data)</text>
+<text x="477" y="385.5" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-BASE-002}</text>
+<rect x="8" y="461" width="482" height="138" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="249" y="484" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">TicketService</text>
+<polyline points="8,507 490,507" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="21" y="534" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ submit(form)</text>
+<text x="477" y="534" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-TKT-001}</text>
+<text x="21" y="572" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ reassign(cmd)</text>
+<text x="477" y="572" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-DIS-004}</text>
+<rect x="8" y="647.5" width="482" height="100" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="249" y="670.5" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">FileService</text>
+<polyline points="8,693.5 490,693.5" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="21" y="720.5" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ validate(file)</text>
+<text x="477" y="720.5" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-TKT-002}</text>
+<rect x="8" y="796" width="482" height="100" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="249" y="819" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">TicketQuery</text>
+<polyline points="8,842 490,842" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="21" y="869" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ timeline(id)</text>
+<text x="477" y="869" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-TKT-003}</text>
+<rect x="510" y="12" width="482" height="480" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="751" y="35" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">Ticket</text>
+<polyline points="510,58 992,58" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="523" y="85" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ resubmit(form)</text>
+<text x="979" y="85" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-TKT-004}</text>
+<text x="523" y="123" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ cancel(reason)</text>
+<text x="979" y="123" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-TKT-005}</text>
+<text x="523" y="161" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ approve()</text>
+<text x="979" y="161" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-DIS-001}</text>
+<text x="523" y="199" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ returnForInfo(reason)</text>
+<text x="979" y="199" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-DIS-002}</text>
+<text x="523" y="237" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ assign(worker)</text>
+<text x="979" y="237" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-DIS-003}</text>
+<text x="523" y="275" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ accept()</text>
+<text x="979" y="275" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-FIX-001}</text>
+<text x="523" y="313" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ release(reason)</text>
+<text x="979" y="313" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-FIX-002}</text>
+<text x="523" y="351" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ finish(result)</text>
+<text x="979" y="351" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-FIX-004}</text>
+<text x="523" y="389" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ confirm()</text>
+<text x="979" y="389" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-CHECK-001}</text>
+<text x="523" y="427" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ rework(reason)</text>
+<text x="979" y="427" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-REPAIR-001}</text>
+<text x="523" y="465" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ rate(stars, text)</text>
+<text x="979" y="465" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-RATE-001}</text>
+<rect x="510" y="526.67" width="482" height="100" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="751" y="549.67" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">Completion</text>
+<polyline points="510,572.67 992,572.67" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="523" y="599.67" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ total()</text>
+<text x="979" y="599.67" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-FIX-003}</text>
+<rect x="510" y="661.33" width="482" height="100" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="751" y="684.33" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">Inbox</text>
+<polyline points="510,707.33 992,707.33" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="523" y="734.33" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ listMine()</text>
+<text x="979" y="734.33" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-MSG-001}</text>
+<rect x="510" y="796" width="482" height="100" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="751" y="819" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">ReportQuery</text>
+<polyline points="510,842 992,842" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="523" y="869" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">+ summary(filter)</text>
+<text x="979" y="869" dy=".35em" text-anchor="end" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">{req=FR-STAT-001}</text>
+</svg>

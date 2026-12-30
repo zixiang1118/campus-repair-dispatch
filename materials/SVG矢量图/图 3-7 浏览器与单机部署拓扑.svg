@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="719" viewBox="0 0 1000 719"><title>浏览器与单机部署拓扑</title><rect width="100%" height="100%" fill="white"/>
+<polyline points="192,26 209,9 805,9 805,167 788,184" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="788,26 805,9" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="192" y="26" width="596" height="158" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="490" y="54" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">«device»  桌面或移动终端</text>
+<rect x="227" y="90" width="526" height="72" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="490" y="112.7" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">«executionEnvironment»  Web 浏览器</text>
+<text x="490" y="139.3" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">HTML、CSS、JavaScript</text>
+<polyline points="490,184 490,285" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="510" y="221" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">HTTPS  /  443</text>
+<text x="510" y="248" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19" font-weight="400" fill="#000000">JSON、multipart/form-data</text>
+<polyline points="12,302 29,285 987,285 987,688 970,705" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="970,302 987,285" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="12" y="302" width="958" height="403" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="491" y="330" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">«device»  课程演示主机</text>
+<rect x="44" y="368" width="395" height="295" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="241" y="403.04" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="700" fill="#000000">«executionEnvironment»</text>
+<text x="241" y="430.97" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="700" fill="#000000">JVM 17</text>
+<rect x="77" y="488" width="328" height="120" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="379,496 389,496 396,503 396,518 379,518 379,496" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="389,496 389,503 396,503" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="241" y="538.03" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">«artifact»</text>
+<text x="241" y="563.97" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">repair.jar</text>
+<rect x="614" y="368" width="323" height="295" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="776" y="403.7" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="700" fill="#000000">«executionEnvironment»</text>
+<text x="776" y="430.3" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="700" fill="#000000">PostgreSQL 16</text>
+<rect x="639" y="488" width="275" height="120" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="888,496 898,496 905,503 905,518 888,518 888,496" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="898,496 898,503 905,503" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="776.5" y="538.03" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">«artifact»</text>
+<text x="776.5" y="563.97" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="19.5" font-weight="400" fill="#000000">schema.sql</text>
+<polyline points="439,527 614,527" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="526" y="492" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">JDBC / TCP</text>
+<text x="526" y="552" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">127.0.0.1</text>
+<text x="526" y="580" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">5432</text>
+</svg>

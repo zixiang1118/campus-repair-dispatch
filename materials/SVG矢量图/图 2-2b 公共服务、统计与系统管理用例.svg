@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="856" viewBox="0 0 1000 856"><title>公共服务、统计与系统管理用例</title><rect width="100%" height="100%" fill="white"/>
+<rect x="451" y="7" width="541" height="842" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="475" y="38" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">校园报修与派工管理系统</text>
+<ellipse cx="318" cy="163" rx="13" ry="13" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="318,176 318,209" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="292,187 344,187" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="298,233 318,209 338,233" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="318" y="255" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="700" fill="#000000">系统用户</text>
+<ellipse cx="76" cy="50" rx="13" ry="13" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="76,63 76,96" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="50,74 102,74" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="56,120 76,96 96,120" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="76" y="142" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="700" fill="#000000">师生报修人</text>
+<polyline points="102,74 198,74" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="76" cy="224" rx="13" ry="13" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="76,237 76,270" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="50,248 102,248" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="56,294 76,270 96,294" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="76" y="316" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="700" fill="#000000">维修人员</text>
+<polyline points="102,248 198,248" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="76" cy="402" rx="13" ry="13" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="76,415 76,448" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="50,426 102,426" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="56,472 76,448 96,472" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="76" y="494" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="700" fill="#000000">后勤管理员</text>
+<polyline points="102,426 157,426 157,390 198,390" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="76" cy="623" rx="13" ry="13" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="76,636 76,669" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="50,647 102,647" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="56,693 76,669 96,693" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="76" y="715" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="700" fill="#000000">系统管理员</text>
+<polyline points="102,647 157,647 157,611 198,611" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="198,74 198,611" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="198,187 274.45,187" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="292,187 274.45,178.22 274.45,195.78" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="344,187 518,106" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="707" cy="106" rx="189" ry="38" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="707" y="95" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="400" fill="#000000">UC-01  登录</text>
+<text x="707" y="120" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-AUTH-001</text>
+<polyline points="344,187 518,204" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="707" cy="204" rx="189" ry="38" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="707" y="193" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="400" fill="#000000">UC-02  退出</text>
+<text x="707" y="218" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-AUTH-002</text>
+<polyline points="344,187 518,302" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="707" cy="302" rx="189" ry="38" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="707" y="291" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="400" fill="#000000">UC-23  查看站内通知</text>
+<text x="707" y="316" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-MSG-001</text>
+<polyline points="157,426 518,426" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="707" cy="426" rx="189" ry="38" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="707" y="415" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="400" fill="#000000">UC-24  查询分类统计</text>
+<text x="707" y="440" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-STAT-001</text>
+<polyline points="157,647 344,647" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="344,647 518,524" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="707" cy="524" rx="189" ry="38" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="707" y="513" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="400" fill="#000000">UC-03  维护账号</text>
+<text x="707" y="538" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-AUTH-003</text>
+<polyline points="344,647 518,616" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="707" cy="616" rx="189" ry="38" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="707" y="605" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="400" fill="#000000">UC-04  配置角色</text>
+<text x="707" y="630" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-AUTH-004</text>
+<polyline points="344,647 518,708" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="707" cy="708" rx="189" ry="38" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="707" y="697" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="400" fill="#000000">UC-05  维护地点</text>
+<text x="707" y="722" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-BASE-001</text>
+<polyline points="344,647 518,800" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="707" cy="800" rx="189" ry="38" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="707" y="789" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="400" fill="#000000">UC-06  维护维修类别</text>
+<text x="707" y="814" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="17.5" font-weight="400" fill="#000000">FR-BASE-002</text>
+</svg>

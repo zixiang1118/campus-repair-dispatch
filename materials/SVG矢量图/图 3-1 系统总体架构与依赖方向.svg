@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="744" viewBox="0 0 1000 744"><title>系统总体架构与依赖方向</title><rect width="100%" height="100%" fill="white"/>
+<rect x="9" y="10" width="982" height="121" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="149,10 149,131" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="79" y="70" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">表现层</text>
+<rect x="165" y="36" width="188" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="259" y="70" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">师生报修端</text>
+<rect x="373" y="36" width="188" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="467" y="70" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">后勤工作台</text>
+<rect x="581" y="36" width="188" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="675" y="70" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">维修任务端</text>
+<rect x="789" y="36" width="188" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="883" y="70" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">系统管理端</text>
+<rect x="9" y="176" width="982" height="121" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="149,176 149,297" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="79" y="236" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">应用层</text>
+<rect x="165" y="202" width="188" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="259" y="236" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">身份与资料服务</text>
+<rect x="373" y="202" width="188" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="467" y="236" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">工单用例服务</text>
+<rect x="581" y="202" width="188" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="675" y="236" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">文件校验服务</text>
+<rect x="789" y="202" width="188" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="883" y="236" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">通知与统计查询</text>
+<rect x="9" y="342" width="982" height="121" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="149,342 149,463" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="79" y="402" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">领域层</text>
+<rect x="165" y="368" width="188" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="259" y="402" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">账号与角色</text>
+<rect x="373" y="368" width="188" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="467" y="402" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">工单与派工记录</text>
+<rect x="581" y="368" width="188" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="675" y="402" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">完工记录与评价</text>
+<rect x="789" y="368" width="188" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="883" y="402" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">访问与迁移规则</text>
+<rect x="9" y="508" width="982" height="121" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="149,508 149,629" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="79" y="568" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="22" font-weight="700" fill="#000000">数据访问层</text>
+<rect x="165" y="534" width="188" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="259" y="568" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">账号与目录存取</text>
+<rect x="373" y="534" width="188" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="467" y="568" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">工单事务存取</text>
+<rect x="581" y="534" width="188" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="675" y="568" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">附件存取</text>
+<rect x="789" y="534" width="188" height="68" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="883" y="568" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="21" font-weight="400" fill="#000000">通知与统计读取</text>
+<polyline points="500,131 500,176" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="506.76,163 500,176 493.24,163" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="523" y="153" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">HTTPS  /  JSON</text>
+<polyline points="500,297 500,342" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="506.76,329 500,342 493.24,329" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="523" y="319" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">用例调用</text>
+<polyline points="500,508 500,480.55" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polygon points="500,463 491.23,480.55 508.77,480.55" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="523" y="485" dy=".35em" text-anchor="start" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="20" font-weight="400" fill="#000000">实现持久化接口</text>
+<rect x="325" y="664.5" width="350" height="69" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="500" y="699" dy=".35em" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="23" font-weight="700" fill="#000000">PostgreSQL 16</text>
+<polyline points="259,629 259,699 325,699" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="312,692.24 325,699 312,705.76" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="883,629 883,699 675,699" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="688,705.76 675,699 688,692.24" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; form-action 'none'">
+<title>校园报修与派工管理系统 · 交互原型</title>
+<style>
+:root{--navy:#173957;--green:#146a61;--light:#e9f5f2;--rule:#d2dce3;--sub:#415669;--red:#af392d;font-family:"Microsoft YaHei",sans-serif;color:#162f43;background:#ebf0f4;font-size:17px}
+*{box-sizing:border-box}body{margin:0}button,select,input,textarea{font:inherit;color:inherit;border:1px solid #aabcc9;border-radius:5px;background:#fff;padding:9px 12px;line-height:1.4;min-width:0}button,select{cursor:pointer}button{font-weight:600;white-space:nowrap}button:hover{border-color:var(--green);color:var(--green);background:var(--light)}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline-offset:2px;outline:3px solid #3486bf}select,input,textarea{width:100%}textarea{display:block;resize:vertical}button:disabled{opacity:.5;cursor:default}input[type=file]{font-size:15px;padding:7px;max-width:100%}
+h1,h2,h3,p{margin:0}h1{font-size:26px;line-height:1.35;margin-bottom:4px}h2{font-size:20px}h3{font-size:18px}p{line-height:1.7}small,.muted{color:var(--sub);font-size:15px}.muted{line-height:1.6}.tiny{font-size:14px}strong{font-weight:700}
+#paper{max-width:1120px;margin:18px auto;background:#fff;border:1px solid var(--rule);box-shadow:0 5px 35px #1226370c}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--navy);padding:12px 22px;color:white}
+.brand,.row,.actions,.between,.inside,.icons,.stack{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-size:20px;font-weight:bold;letter-spacing:.5px;gap:10px}.between{justify-content:space-between}.top button,.top select{background:transparent;color:white;border:1px solid #a1b5c8;display:inline-block;width:auto;font-size:15px;padding:6px 9px}.top option{background:white;color:var(--navy)}.top button:hover{background:#345977}.badge{font-size:14px;padding:4px 8px;color:#fff8dd;background:#675323;border:1px solid #dcc98b;border-radius:4px;font-weight:400}
+.inside{align-items:stretch;gap:0;flex-wrap:nowrap}.side{width:187px;flex:none;background:#f2f5f8;border-right:1px solid var(--rule);padding:18px 0}.who{padding:0 15px 17px;border-bottom:1px solid var(--rule);margin-bottom:10px}.who b,.who small{display:block}.who b{font-size:18px;margin-top:3px}.side button{width:100%;text-align:left;border:0;background:transparent;border-radius:0;padding:13px 14px;font-weight:400;font-size:16px;white-space:normal}.side button.current{border-left:4px solid var(--green);background:#dcefe9;color:#0d534b;font-weight:700;padding-left:10px}
+main{min-width:0;flex:1;padding:19px 24px 22px;min-height:385px}.crumb{font-size:14px;color:var(--sub);margin-bottom:8px}.head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;margin-bottom:13px}.fr{font-size:13px;color:#364d60;letter-spacing:.1px;line-height:1.55;margin-top:3px;max-width:100%}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}.wide{grid-column:1/-1}.field{display:flex;flex-direction:column;gap:5px;min-width:0;font-size:16px;font-weight:600}.field input,.field textarea,.field select{font-weight:400}.field em{color:var(--red);font-style:normal}.actions{border-top:1px solid var(--rule);margin-top:16px;padding-top:14px;justify-content:flex-end;gap:10px}
+.primary{color:white;background:var(--green);border-color:var(--green);padding-left:21px;padding-right:21px}.primary:hover{background:#0d544d;color:white}.danger{color:var(--red);border-color:#dca49b}.link{background:transparent;border:0;color:var(--green);padding:6px 2px}.no{font-variant-numeric:tabular-nums;color:var(--navy);font-weight:bold}.status,.tag{display:inline-block;font-size:15px;font-weight:600;padding:4px 10px;border-radius:5px;color:#0d584d;background:#dff1eb}.status.wait{background:#fbefd8;color:#815321}.status.past{color:#465967;background:#e8edf1}.tag{font-size:14px;background:#e8eff6;color:var(--navy)}
+.message,.alert{margin:0 0 14px;padding:10px 14px;background:var(--light);color:#115852;border-left:4px solid var(--green);font-size:16px;line-height:1.6}.alert{background:#fff1ee;border-color:var(--red);color:#913026}.invalid{border:2px solid var(--red);background:#fff9f7}.err{color:var(--red);font-size:15px}.box{border:1px solid var(--rule);border-radius:6px;padding:15px 18px;margin:12px 0}.box h2{margin-bottom:7px}.item{border-bottom:1px solid var(--rule);padding:12px 0}.item:last-child{border-bottom:0}.row>.grow{flex:1;min-width:120px}.row>.fit{width:auto}.compact button{font-size:15px;padding:6px 9px}.ticket{border-top:3px solid #3c6681;background:#f1f5f9;padding:13px 15px;margin-bottom:14px}.ticket h2{margin:5px 0;font-size:20px;overflow-wrap:anywhere}.ticket p{font-size:16px}.ticket .row{gap:14px}.path{font-size:16px;color:#2d495e}
+.stack{display:flex;flex-direction:column;align-items:stretch;gap:10px}.list{width:100%;border-collapse:collapse;table-layout:auto}.list th,.list td{padding:12px 9px;text-align:left;border-bottom:1px solid var(--rule);font-size:16px;overflow-wrap:anywhere}.list th{font-size:15px;background:#f0f4f7}.list button{font-size:15px;padding:6px 10px}
+.timeline{padding:4px 0 0 17px;margin:11px 0 0 8px;border-left:2px solid #abcfc9}.timeline .entry{position:relative;margin-bottom:14px;display:grid;grid-template-columns:75px 1fr;gap:8px;font-size:16px;align-items:start;line-height:1.5}.timeline .entry:before{position:absolute;content:'';left:-24px;top:6px;background:var(--green);border-radius:50%;width:12px;height:12px}.entry p{overflow-wrap:anywhere}
+.metric{border-top:3px solid var(--green);background:#f3f7f9;padding:13px 14px}.metric b{display:block;font-size:28px;color:var(--navy);margin-top:4px}.bars{display:grid;grid-template-columns:80px 1fr 62px;gap:15px;align-items:center;margin:15px 0}.track{height:13px;background:#edf1f5}.fill{height:100%;background:var(--green)}
+.demo{max-width:1120px;margin:0 auto 20px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.demo select{width:auto;font-size:16px}.demo p{font-size:15px;max-width:720px}.login{margin:0 auto;padding:8px 16px;max-width:900px}.login .grid{gap:13px;margin:20px 0 14px}.login button{text-align:left;border:1px solid #abc2d1;border-left:4px solid var(--green);padding:17px;background:#f5f8fa;white-space:normal;min-height:90px}.login button:hover{background:var(--light)}.login small{display:block;margin-top:6px;font-weight:400}.empty{text-align:center;padding:34px 10px}.empty h2{font-size:23px;margin:10px}.empty p{margin:8px 0 18px}.photo{width:126px;background:white;border:1px solid #bcccd6;border-radius:4px;overflow:hidden}.photo img,.photo svg{object-fit:contain;width:100%;display:block;max-height:96px}.photo div{font-size:13px;text-align:center;color:var(--sub);padding:3px}.hint{font-size:15px;margin-top:9px;color:var(--sub)}.attach{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-top:8px}.money{font-weight:bold;color:#0e675e;font-size:19px}
+@media(max-width:780px){#paper{margin:0 auto;box-shadow:none}.inside{display:block}.side{width:auto;padding:8px 10px;display:flex;flex-wrap:wrap;gap:5px;border-bottom:1px solid var(--rule)}.side button{width:auto;border-radius:4px;font-size:14px;padding:6px 9px}.side button.current{padding:6px 9px;border:0}.who{display:none}.top{padding:11px 13px;gap:7px}.brand{font-size:17px}.top .icons{gap:7px}.top button,.top select{padding:6px;max-width:100%;font-size:14px}.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding:14px 13px}h1{font-size:23px}.demo{padding:8px 12px}.fr{overflow-wrap:anywhere}.row{gap:9px}.box{padding:13px}button{font-size:16px}.login{padding:5px 1px}.list th,.list td{font-size:15px}}
+@media(max-width:560px){.grid,.grid.three,.grid.four{grid-template-columns:1fr;gap:11px}.grid.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.login .grid{grid-template-columns:1fr}.list,.list tr,.list td,.list tbody{display:block}.list tr{border:1px solid var(--rule);margin:9px auto;padding:8px 10px}.list thead{display:none}.list td{display:flex;justify-content:space-between;align-items:center;gap:9px;padding:8px 4px;text-align:right}.list td:before{content:attr(data-head);color:var(--sub);flex:none}.list td:last-child{border-bottom:0}.metric b{font-size:25px}.ticket{padding:12px}.actions{justify-content:flex-start}.timeline .entry{grid-template-columns:52px 1fr}.brand .badge{font-size:12px}.icons{max-width:100%}.demo select{max-width:100%}.demo .row{width:100%}.row>.fit{max-width:100%}.top .icons{display:flex}.head{margin-bottom:9px}.field{font-size:16px}.row>.grow{flex-basis:135px}}
+</style></head>
+<body><div id="paper"></div><div class="demo"><div><b>原型演示</b><p>所有内容均为虚构示例。切换身份可接续当前进度，选择预设场景会重置本页演示数据。刷新后恢复初始状态。</p></div>
+<select aria-label="选择预设场景" id="scene" onchange="preset(this.value);this.value=''"><option value="">载入演示场景</option><option value="start">新建报修</option><option value="review">等待后勤受理</option><option value="assign">后勤派工</option><option value="take">待接单</option><option value="fix">维修中</option><option value="verify">验收与返修</option><option value="rating">提交评价</option><option value="redo">返修后改派</option><option value="stats">五单统计样本</option><option value="denied">无权限</option><option value="empty">无数据</option><option value="reset">重置并退出</option></select></div>
+<script>
+'use strict';
+const pages=[{"name": "报修表单", "who": "师生报修人", "frs": ["FR-TKT-001", "FR-TKT-002", "FR-TKT-004"]}, {"name": "我的报修", "who": "师生报修人", "frs": ["FR-TKT-003"]}, {"name": "工单详情与进度", "who": "师生报修人", "frs": ["FR-TKT-003", "FR-TKT-004", "FR-TKT-005"]}, {"name": "验收评价", "who": "师生报修人", "frs": ["FR-CHECK-001", "FR-REPAIR-001", "FR-RATE-001"]}, {"name": "受理与派工工作台", "who": "后勤管理员", "frs": ["FR-DIS-001", "FR-DIS-002", "FR-DIS-003", "FR-DIS-004"]}, {"name": "维修统计", "who": "后勤管理员", "frs": ["FR-STAT-001"]}, {"name": "我的维修任务", "who": "维修人员", "frs": ["FR-FIX-001", "FR-FIX-002"]}, {"name": "维修处理与完工反馈", "who": "维修人员", "frs": ["FR-FIX-002", "FR-FIX-003", "FR-FIX-004"]}, {"name": "用户与角色管理", "who": "系统管理员", "frs": ["FR-AUTH-003", "FR-AUTH-004"]}, {"name": "地点与维修类别维护", "who": "系统管理员", "frs": ["FR-BASE-001", "FR-BASE-002"]}, {"name": "登录与退出", "who": "系统用户", "frs": ["FR-AUTH-001", "FR-AUTH-002"]}, {"name": "站内通知", "who": "系统用户", "frs": ["FR-MSG-001"]}],identities={s:['林同学','师生报修人'],s2:['陈同学','师生报修人'],d:['后勤值班员','后勤管理员'],a:['维修甲','维修人员'],b:['维修乙','维修人员'],m:['系统管理员','系统管理员']};
+const rolekey={s:'s',s2:'s',d:'d',a:'w',b:'w',m:'m'},areas={s:[1,2,3,4],d:[5,6],w:[7,8],m:[9,10]};
+const $=id=>document.getElementById(id),html=(id,v)=>$(id).innerHTML=v,esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),val=k=>($(k)?.value||'').trim(),money=x=>Number(x||0).toFixed(2);
+let user='',page=11,current='BX-001',tickets=[],msgs=[],users={},places=[],cats=[],flash='',query='',qstate='',kind='',where='',hidePic=false,showEditor='',stepTime=0;
+function init(){tickets=[];msgs=[];users=structuredClone(identities);places=['教学楼 / B401','教学楼 / B402','图书馆 / A201'];cats=['照明','给排水','门窗'];user='';page=11;current='BX-001';query=qstate=kind=where='';stepTime=0;showEditor='';flash='';hidePic=false}
+function button(label,js,c=''){return `<button type="button" class="${c}" onclick="${js}">${label}</button>`}
+const btn=(t,js)=>button(t,js,'primary'),text=(id,label,v='',attrs='')=>`<label class="field"><span>${label}</span><input id="${id}" value="${esc(v)}" ${attrs}></label>`;
+const dropdown=(id,opts,sel='',attrs='')=>`<select aria-label="${esc(id)}" id="${id}" ${attrs}>${opts.map(x=>{let [v,t]=Array.isArray(x)?x:[x,x];return `<option value="${esc(v)}" ${sel==v?'selected':''}>${esc(t)}</option>`}).join('')}</select>`;
+const field=(name,content)=>`<label class="field"><span>${name}</span>${content}</label>`;
+const status=s=>`<span class="status ${['已撤销','已关闭'].includes(s)?'past':s.startsWith('待')?'wait':''}">${s}</span>`;
+const actions=(...a)=>`<div class="actions">${a.join('')}</div>`;
+const grid=(heads,rows)=>`<table class="list"><thead><tr>${heads.map(h=>'<th>'+h+'</th>').join('')}</tr></thead><tbody>${rows.map(row=>'<tr>'+row.map((v,i)=>`<td data-head="${heads[i]}">${v}</td>`).join('')+'</tr>').join('')}</tbody></table>`;
+function get(){return tickets.find(t=>t.id===current)}
+function can(t){return t&&((rolekey[user]==='s'&&t.owner===user)||user==='d'||(t.worker===user&&['维修中','待接单'].includes(t.state)))}
+function blank(title,body,bt=''){return `<div class="empty"><h2>${title}</h2><p class="muted">${body}</p>${bt}</div>`}
+function fail(msg,id=''){html('err',`<div role="alert" class="alert">${esc(msg)}</div>`);if($(id)){$(id).classList.add('invalid');$(id).focus();$(id).oninput=()=>{$(id).classList.remove('invalid');html('err','')}}}
+function clock(){let n=8*60+stepTime++*13;return String(Math.floor(n/60)%24).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}
+function event(t,state,act,to='',reason=''){let stamp=clock();t.ver++;t.state=state;t.log.push({stamp,act,reason,user:identities[user]?.[0]||'系统',state});if(to)msgs.unshift({to,id:t.id,act,stamp,state,read:false})}
+function newTicket(owner='s',id='BX-001'){return {id,owner,loc:'教学楼 / B401',kind:'照明',desc:'教室靠窗一排照明灯不亮',contact:identities[owner][0],phone:'00000000001',date:'2026-12-08',state:'',ver:-1,worker:'',rounds:[],done:[],log:[],rating:null,reworks:0,photos:[]}}
+function setIdentity(id,n=0,tid='',tip=''){if(id&&!users[id])return fail('该演示账号已停用，请切换其他身份。');editing=false;user=id;query=qstate=kind=where='';showEditor='';if(tid)current=tid;flash=tip;go(n||(id?areas[rolekey[id]][0]:11))}
+function go(n,tid=''){if(n!==1)editing=false;page=n;if(tid)current=tid;showEditor='';hidePic=false;render()}
+function header(t){return `<div class="ticket"><div class="between"><div class="row"><span class="no">${t.id}</span>${status(t.state)}<span class="path">主校区 / ${esc(t.loc)} · ${esc(t.kind)}</span></div><small>${t.date}</small></div><h2>${esc(t.desc)}</h2><div class="muted">${esc(t.contact)} · ${esc(t.phone.slice(0,3))}****${esc(t.phone.slice(-4))}　已派工 ${t.rounds.length} 轮　返修 ${t.reworks} 次</div>${t.photos.length?pictures(t.photos):''}</div>`}
+function pictures(arr){return '<div class="attach">'+arr.map(s=>'<div class="photo">'+(s==='demo'?'<svg viewBox="0 0 146 67" xmlns="http://www.w3.org/2000/svg"><rect width="146" height="67" fill="#e7eef4"/><path fill="#fff" stroke="#395b71" stroke-width="2" d="M17 21h112v21H17z M25 27h96v9H25z"/><path d="M41 45l-5 10m36-10v12m35-12 5 10" stroke="#d0a027" stroke-width="2"/></svg>':'<img alt="本地图片预览" src="'+esc(s)+'">')+'<div>'+(s==='demo'?'示意图 · 示例数据':'图片预览')+'</div></div>').join('')+'</div>'}
+function render(){
+ let id=user,role=rolekey[id],p=pages[page-1],nav=areas[role]||[],t=get(),menu=Object.keys(identities).filter(k=>users[k]).map(k=>[k,identities[k][0]]);
+ let bar=`<header class="top"><div class="brand"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M2 12L14 3l12 9M5 11v14h18V11M11 25v-9h6v9" stroke="white" fill="none" stroke-width="2.2" stroke-linejoin="round"/></svg>校园报修与派工<span class="badge">示例数据</span></div>${id?`<div class="icons">${button('站内通知 '+msgs.filter(m=>m.to===id&&!m.read).length,'go(12)')}${dropdown('identity',menu,id,'onchange="setIdentity(this.value)" title="切换演示身份"')}${button('退出',"setIdentity('')")}</div>`:''}</header>`;
+ let side=id?`<aside class="side"><div class="who"><small>当前角色</small><b>${identities[id][1]}</b></div>${nav.map(i=>button(pages[i-1].name,'go('+i+')',i===page?'current':'')).join('')}</aside>`:'';
+ let head=`<div class="crumb">${id?identities[id][1]+'工作台':'本地交互原型'}　/　P-${String(page).padStart(2,'0')}</div><div class="head"><div><h1>${p.name}</h1><div class="fr">${p.frs.join('　')}</div></div></div>`;
+ let content;
+ if(!id||page===11)content=login();
+ else if(![...nav,12].includes(page))content=denied();
+ else content=({1:applyView,2:listView,3:detail,4:verify,5:review,6:stats,7:tasks,8:processView,9:manage,10:catalog,12:inbox}[page]||denied)(t);
+ html('paper',bar+'<div class="inside">'+side+'<main>'+head+'<div id="err" aria-live="polite">'+(flash?'<div class="message">'+esc(flash)+'</div>':'')+'</div>'+content+'</main></div>');flash='';
+}
+function login(){let item=(k,desc)=>button((k==='m'?'系统管理员':identities[k][1]+'　·　'+identities[k][0])+'<small>'+desc+'</small>',`setIdentity('${k}')`);return `<div class="login"><p>选择演示身份，进入相应工作台。办理过程中可从页头切换身份。</p><div class="grid">${item('s','提交报修、查询进度、验收和评价')}${item('d','受理申请、人工派工、查看统计')}${item('a','接收任务、记录用料和提交完工')}${item('m','管理用户、角色、地点和维修类别')}</div><p class="muted">原型不采集真实账号与密码。陈同学、维修乙可在进入工作台后切换。</p></div>`}
+function denied(){return blank('无权查看此工单','当前身份不具备访问权限，请返回本人工作台。',btn('返回工作台','go('+(rolekey[user]==='s'?2:areas[rolekey[user]][0])+')'))}
+
+let editing=false;
+function applyView(t){
+ let redo=editing&&can(t)&&t.state==='待补充',a=redo?t:newTicket(user);
+ let places0=places.filter(x=>!x.startsWith('停用')),builds=Array.from(new Set(places0.map(x=>x.split(' / ')[0]))),b=builds.includes(a.loc.split(' / ')[0])?a.loc.split(' / ')[0]:builds[0];
+ return `${redo?'<div class="message">原单 '+t.id+' · '+esc(t.log.at(-1).reason)+'</div>':''}<div class="grid three">
+ ${field('校区 *',dropdown('campus',['主校区']))}${field('楼宇 *',dropdown('building',builds,b,'onchange="locChange()"'))}${field('房间 *',dropdown('room',places0.filter(x=>x.startsWith(b+' / ')).map(x=>x.split(' / ')[1]),a.loc.split(' / ')[1]))}
+ ${field('维修类别 *',dropdown('category',cats.filter(x=>!x.startsWith('停用')),a.kind))}${text('person','联系人 *',a.contact,'maxlength="40"')}${text('phone','联系电话 *',a.phone,'inputmode="numeric" maxlength="11"')}
+ <div class="wide">${field('故障描述 *',`<textarea rows="2" id="description" maxlength="500">${esc(a.desc)}</textarea>`)}</div></div>
+ <div class="between" style="margin-top:12px"><div class="grow"><b>现场图片</b>　<small>可选，至多 3 张，JPEG 或 PNG，每张 ≤ 5 MiB</small></div>
+ <input id="upload" type="file" accept="image/png,image/jpeg" multiple style="max-width:265px" aria-label="上传现场图片"></div>
+ ${actions(button('我的报修','go(2)'),btn(redo?'补充并重提':'提交报修','sendTicket('+Boolean(redo)+')'))}`
+}
+function locChange(){let opts=places.filter(x=>x.startsWith(val('building')+' / ')).map(x=>x.split(' / ')[1]);$('room').outerHTML=dropdown('room',opts)}
+function photos(){let f=Array.from($('upload').files);if(f.length>3||f.some(x=>!['image/jpeg','image/png'].includes(x.type)||x.size>5*1024*1024)){fail('图片仅限 JPEG、PNG，每张不超过 5 MiB，最多 3 张。','upload');return null}return f.map(i=>URL.createObjectURL(i))}
+function sendTicket(redo){
+ if(!val('building')||!val('room')||!val('category'))return fail('请选择可用的地点和维修类别。');
+ if(!val('person'))return fail('请填写联系人。','person');
+ if(!/^\d{11}$/.test(val('phone')))return fail('请填写 11 位联系电话。','phone');
+ if(!val('description'))return fail('故障描述不能为空，请说明故障现象。','description');
+ let pics=photos();if(!pics)return;
+ let t=redo?get():newTicket(user,'BX-'+String(tickets.length+1).padStart(3,'0'));
+ if(redo&&(!can(t)||t.state!=='待补充'))return fail('工单已更新，请核对后重试。');
+ Object.assign(t,{loc:val('building')+' / '+val('room'),kind:val('category'),desc:val('description'),contact:val('person'),phone:val('phone')});
+ t.photos.push(...pics);if(!redo)tickets.unshift(t);event(t,'待受理',redo?'补充重提':'提交报修','d',t.desc);
+ editing=false;flash=redo?'补充内容已提交，单号不变。':'报修已提交，后勤将核对申请。';go(3,t.id)
+}
+function listView(){
+ let ts=tickets.filter(t=>t.owner===user&&(!query||[t.id,t.loc,t.kind,t.desc].some(x=>x.includes(query)))&&(!qstate||t.state===qstate));
+ let f=`<div class="row" style="margin-bottom:14px"><input id="query" aria-label="搜索报修单" class="grow" placeholder="单号、地点、类别或故障" value="${esc(query)}">${dropdown('qstate',[['','全部状态'],'待受理','待补充','待派工','待接单','维修中','待验收','待评价','已关闭','已撤销'],qstate,'class="fit"')}${button('查询',"query=val('query');qstate=val('qstate');render()")}${btn('新建报修','editing=false;go(1)')}</div>`;
+ return f+(ts.length?grid(['工单号','地点','类别','当前状态','操作'],ts.map(t=>[t.id,esc(t.loc),esc(t.kind),status(t.state),button('查看详情',"go(3,'"+t.id+"')")])):blank('暂无符合条件的报修单','请尝试其他单号，或清除筛选后查看全部申请。',button('清除筛选',"query=qstate='';render()")))
+}
+function historyView(t){return '<div class="timeline">'+t.log.slice().reverse().map(e=>`<div class="entry"><span class="muted">${e.stamp}</span><div><b>${esc(e.act)}</b>　<small>${esc(e.user)} · ${e.state}</small>${e.reason?'<p class="muted">'+esc(e.reason)+'</p>':''}</div></div>`).join('')+'</div>'}
+function detail(t){
+ if(!t)return blank('还没有选择工单','请先在“我的报修”中选择一张工单。',btn('我的报修','go(2)'));
+ if(!can(t))return denied();
+ let acts=[button('返回列表','go(2)')];
+ if(['待受理','待补充'].includes(t.state))acts.push(button('撤销申请',"showEditor='cancel';render()",'danger'));
+ if(t.state==='待补充')acts.push(btn('补充重提','editing=true;go(1)'));
+ if(['待验收','待评价'].includes(t.state))acts.push(btn(t.state==='待验收'?'去验收':'去评价','go(4)'));
+ let review=t.rating?`<div class="message">最终评价　${t.rating.stars} 星 · ${esc(t.rating.note)}</div>`:'';
+ return header(t)+review+(showEditor==='cancel'?reasonForm('撤销申请','cancel'):actions(...acts))+'<h2 style="margin-top:17px">办理进度</h2>'+historyView(t)+(t.done.length?results(t):'')
+}
+function results(t){return t.done.slice().reverse().map((v,j)=>`<div class="box"><div class="between"><div><h3>第 ${v.round} 轮完工　·　${esc(identities[v.worker][0])}</h3><p>${esc(v.result)}</p><p class="muted">${esc(v.material)}　<span class="money">¥ ${money(v.cost)}</span></p></div>${pictures(v.pics)}</div></div>`).join('')}
+function reasonForm(label,code){return `<div class="box">${text('reason',label+'原因 *','','placeholder="请填写具体原因" maxlength="300"')}${actions(button('取消',"showEditor='';render()"),btn('确认'+label,"reasonSubmit('"+code+"')"))}</div>`}
+function reasonSubmit(code){
+ let t=get(),s=val('reason');if(!s)return fail('请填写具体原因。','reason');
+ if(!can(t))return fail('当前身份无权办理。');
+ if(code==='cancel'&&t.owner===user&&['待受理','待补充'].includes(t.state)){event(t,'已撤销','撤销申请','d',s);go(3)}
+ else if(code==='return'&&user==='d'&&t.state==='待受理'){event(t,'待补充','退回补充',t.owner,s);flash='工单已退回，已通知报修人。';go(5)}
+ else if(code==='back'&&t.owner===user&&t.state==='待验收'){t.reworks++;event(t,'待派工','申请返修','d',s);flash='原单已转回后勤，前次完工记录保留。';go(3)}
+ else if(code==='release'&&t.worker===user){t.rounds.at(-1).ended=true;t.worker='';event(t,'待派工','申请改派','d',s);flash='已交回后勤，当前轮次结束。';go(7)}
+ else fail('工单已更新，请核对后重试。')
+}
+function verify(t){
+ if(!t)return blank('暂无待验收任务','维修人员提交完工后可在这里核验。',button('我的报修','go(2)'));
+ if(!can(t))return denied();
+ if(!['待验收','待评价'].includes(t.state))return blank('当前工单无需验收或评价','请从列表中选择待验收或待评价的工单。',button('我的报修','go(2)'));
+ let form=t.state==='待评价'?`<div class="grid">${field('星级 *',dropdown('stars',[['','请选择星级'],...[5,4,3,2,1].map(j=>[j,j+' 星'])]))}${text('comment','评价意见 *','','maxlength="300" placeholder="请说明维修体验"')}</div>${actions(btn('提交评价并关闭','rate()'))}`:showEditor==='back'?reasonForm('申请返修','back'):actions(button('申请返修',"showEditor='back';render()",'danger'),btn('确认验收','confirmCheck()'));
+ return header(t)+results(t)+form
+}
+function confirmCheck(){let t=get();if(!can(t)||t.state!=='待验收')return;event(t,'待评价','确认验收');flash='已通过验收，请填写最终评价。';go(4)}
+function rate(){let t=get();if(!can(t)||t.state!=='待评价'||t.rating)return;if(!val('stars'))return fail('请选择 1 至 5 星。','stars');if(!val('comment'))return fail('请填写评价意见。','comment');t.rating={stars:+val('stars'),note:val('comment')};event(t,'已关闭','提交评价','',t.rating.stars+' 星');flash='评价已保存，工单已关闭。';go(3)}
+function selectTicket(ts){return ts.length>1?'<div class="row" style="margin-bottom:10px">'+dropdown('选择工单',ts.map(t=>[t.id,t.id+'　'+t.loc+'　'+t.state]),current,'onchange="go(page,this.value)"')+'</div>':''}
+function review(t){
+ let ts=tickets.filter(x=>['待受理','待派工'].includes(x.state));
+ if(!ts.length)return blank('暂无待办工单','新申请或退回的任务会出现在此处。',button('查看统计','go(6)'));
+ if(!ts.includes(t)){t=ts[0];current=t.id}
+ let re=t.rounds.length>0;
+ let q=`<div class="row" style="margin-bottom:13px"><span class="tag">待受理　${ts.filter(x=>x.state==='待受理').length}</span><span class="tag">待派工　${ts.filter(x=>x.state==='待派工').length}</span></div>`+selectTicket(ts)+header(t);
+ if(t.state==='待受理')return q+'<p>请核对地点、故障描述和联系方式。资料不全时退回并注明缺项。</p>'+(showEditor==='return'?reasonForm('退回补充','return'):actions(button('退回补充',"showEditor='return';render()"),btn('受理工单','approve()')));
+ let options=Object.keys(users).filter(k=>rolekey[k]==='w'&&users[k]).map(k=>[k,identities[k][0]]);
+ return q+(re?'<div class="message">上轮由 '+identities[t.rounds.at(-1).worker][0]+' 办理　·　'+esc(t.log.at(-1).reason)+'</div>':'')+`<div class="grid">${field('指派维修人员 *',dropdown('worker',[['','请选择启用的人员'],...options],re?'b':'a'))}<div class="field">派工轮次<div class="box" style="margin:0;padding:9px">第 ${t.rounds.length+1} 轮</div></div></div><p class="hint">保存后向接收人发送站内通知，历史派工记录不变。</p>${actions(btn(re?'确认改派':'确认派工','assign()'))}`
+}
+function approve(){let t=get();if(user==='d'&&t.state==='待受理'){event(t,'待派工','受理工单');go(5)}}
+function assign(){let t=get(),w=val('worker');if(!w||!users[w])return fail('请选择启用的维修人员。','worker');if(user!=='d'||t.state!=='待派工'||t.worker)return fail('工单状态已发生变化。');t.worker=w;t.rounds.push({worker:w,ended:false});event(t,'待接单',t.rounds.length===1?'人工派工':'改派工单',w,'第 '+t.rounds.length+' 轮 · '+identities[w][0]);flash=t.id+' 已派给'+identities[w][0]+'。';go(5)}
+function tasks(t){
+ let ts=tickets.filter(x=>x.worker===user);
+ if(!ts.length)return blank('暂无维修任务','这里只显示当前指派给本人的待接单和维修中任务。',button('查看通知','go(12)'));
+ if(!ts.includes(t)){t=ts[0];current=t.id}
+ return selectTicket(ts)+header(t)+(t.reworks?'<div class="message">返修说明　'+esc(t.log.filter(e=>e.act==='申请返修').at(-1).reason)+'</div>':'')+'<p>请核对任务与现场条件。若无法接修，说明原因后交回后勤。</p>'+(showEditor==='release'?reasonForm('申请改派','release'):actions(button('申请改派',"showEditor='release';render()"),t.state==='待接单'?btn('确认接单','acceptTask()'):btn('填写完工反馈','go(8)')))
+}
+function acceptTask(){let t=get();if(t.worker===user&&t.state==='待接单'){event(t,'维修中','接单');go(8)}}
+function processView(t){
+ if(!t||!can(t)||t.state!=='维修中')return blank('请先接单','只有已接收的本人任务可填写维修情况。',button('我的任务','go(7)'));
+ if(showEditor==='release')return header(t)+reasonForm('申请改派','release');
+ return header(t)+text('result','维修结果 *',t.reworks?'更换接线端子，复查灯光稳定':'更换故障灯管并通电检查','maxlength="300"')+`<div class="grid four" style="margin-top:11px">
+ ${text('mat','材料名称',t.reworks?'接线端子':'灯管','maxlength="50"')}${text('qty','数量',t.reworks?'2':'1','type="number" step="0.01" oninput="sumCost()"')}${text('unit','单位',t.reworks?'个':'支','maxlength="8"')}${text('price','单价（元）',t.reworks?'1.50':'18.00','type="number" step="0.01" oninput="sumCost()"')}</div>
+ <div class="between" style="margin-top:9px"><div class="row compact">${button('无用料','withoutMat()')}<span class="money" id="sum">本轮费用　¥ ${t.reworks?'3.00':'18.00'}</span></div><div class="row compact"><small id="picLabel">完工图 · 示例图已选</small>${button('切换图片','changePic()')}</div></div>
+ <input type="file" multiple id="upload" aria-label="完工图" accept="image/png,image/jpeg" hidden>
+ ${actions(button('申请改派',"showEditor='release';render()"),btn('提交完工','finish()'))}`
+}
+function sumCost(){let v=Number(val('qty'))*Number(val('price'));html('sum','本轮费用　¥ '+money(v))}
+function withoutMat(){['mat','qty','unit','price'].forEach(k=>$(k).value='');sumCost()}
+function changePic(){hidePic=!hidePic;$('upload').hidden=!hidePic;html('picLabel',hidePic?'请选择完工图':'完工图 · 示例图已选');if(!hidePic)$('upload').value=''}
+function finish(){
+ let t=get();if(!t||t.worker!==user||t.state!=='维修中')return fail('当前任务不能完工。');
+ if(!val('result'))return fail('请填写维修结果。','result');
+ let ask=['mat','qty','unit','price'].some(k=>val(k)),q=+val('qty'),u=+val('price');
+ if(ask&&(!val('mat')||!val('unit')||!val('price')||q<=0||u<0||q*u>=1e10||!$('price').validity.valid||!$('qty').validity.valid))return fail('请核对用料，数量须大于零，单价不得为负，金额最多两位小数。','qty');
+ let pics=hidePic?photos():['demo'];if(!pics)return;if(!pics.length)return fail('请添加完工图。','upload');
+ let cost=ask?Math.round((q*u+Number.EPSILON)*100)/100:0;
+ t.done.push({round:t.rounds.length,result:val('result'),cost,worker:user,material:ask?val('mat')+' × '+q+' '+val('unit'):'无用料',pics});t.rounds.at(-1).ended=true;t.worker='';event(t,'待验收','提交完工',t.owner,val('result'));flash=t.id+' 已完工，等待报修人验收。';go(7)
+}
+
+let startDate='2026-12-01',endDate='2026-12-31';
+function stats(){
+ let visible=tickets.filter(t=>t.date>=startDate&&t.date<=endDate&&(!kind||t.kind===kind)&&(!where||t.loc.startsWith(where+' / ')));
+ let count=visible.length,r=visible.filter(t=>t.rating),re=visible.filter(t=>t.reworks).length,avg=r.length?(r.reduce((n,t)=>n+t.rating.stars,0)/r.length).toFixed(1):'—';
+ let vals=[['报修总数',count],['返修工单',re],['有效评价',r.length],['平均星级',avg]];
+ const buildings=Array.from(new Set(places.map(x=>x.replace(/^停用 · /,'').split(' / ')[0])));
+ let s=`<div class="grid four">${text('start','起始日期',startDate,'type="date"')}${text('end','截止日期',endDate,'type="date"')}${field('楼宇',dropdown('bld',[['','全部楼宇'],...buildings],where))}${field('维修类别',dropdown('cat',[['','全部类别'],...cats.map(v=>v.replace(/^停用 · /,''))],kind))}</div><div class="between compact" style="margin:12px 0"><small>按首次提交日期筛选，返修仍按一张工单统计。</small>${btn('查询统计','filterStats()')}</div>`;
+ if(!count)return s+blank('所选时段暂无报修记录','调整筛选条件后重试。');
+ return s+'<div class="grid four stats">'+vals.map(([name,v])=>`<div class="metric"><small>${name}</small><b>${v}</b></div>`).join('')+'</div><div class="box"><h2>工单状态分布</h2>'+Array.from(new Set(visible.map(t=>t.state))).map(s=>{let num=visible.filter(t=>t.state===s).length;return `<div class="bars"><span>${s}</span><div class="track"><div class="fill" style="width:${num*100/count}%"></div></div><b>${num} 单</b></div>`}).join('')+'</div>'
+}
+function filterStats(){if(!val('start')||!val('end')||val('start')>val('end'))return fail('请核对查询日期。','start');startDate=val('start');endDate=val('end');kind=val('cat');where=val('bld');render()}
+function manage(){
+ let tab=grid(['演示账号','姓名','角色','状态','操作'],Object.keys(users).map(k=>[k,esc(identities[k][0]),identities[k][1],users[k]?status('启用'):'停用',k==='m'||k==='d'?'固定管理岗':`<div class="row compact">${button(users[k]?'停用':'启用',`toggleUser('${k}')`)}${button('角色',`showEditor='${k}';render()`)}</div>`]));
+ let panel=showEditor==='new'?`<div class="box"><div class="grid">${text('username','演示姓名','','maxlength="12"')}${field('角色',dropdown('newRole',['师生报修人','维修人员']))}</div>${actions(button('取消',"showEditor='';render()"),btn('保存账号','addAccount()'))}</div>`:showEditor?`<div class="box"><b>${esc(identities[showEditor][0])} · 调整角色</b><div style="margin-top:8px">${dropdown('newRole',['师生报修人','维修人员'],identities[showEditor][1])}</div>${actions(button('取消',"showEditor='';render()"),btn('保存角色','changeRole()'))}</div>`:'';
+ return panel+tab+actions(button('地点与类别','go(10)'),btn('新增账号',"showEditor='new';render()"))+'<p class="hint">演示保留两个固定管理岗。业务账号办理中的任务需先完成或交接。</p>'
+}
+function busy(k){return tickets.some(t=>(t.worker===k||t.owner===k)&&!['已关闭','已撤销'].includes(t.state))}
+function toggleUser(k){if(user!=='m'||['m','d'].includes(k))return;if(users[k]&&busy(k))return fail('账号存在办理中的工单，请先完成或交接。');users[k]=!users[k];flash='账号状态已更新。';render()}
+function addAccount(){if(!val('username'))return fail('请输入演示姓名。','username');let k='u'+Object.keys(users).length;identities[k]=[val('username'),val('newRole')];users[k]=true;rolekey[k]=val('newRole')==='师生报修人'?'s':'w';flash='已创建演示账号 '+k;go(9)}
+function changeRole(){if(user!=='m'||busy(showEditor))return fail('当前有任务未完成，请先进行交接。');identities[showEditor][1]=val('newRole');rolekey[showEditor]=val('newRole')==='师生报修人'?'s':'w';flash='角色已更新，请按新角色重新进入。';go(9)}
+function catalog(){
+ let group=(list,type,title)=>`<div class="box"><h2>${title}</h2>${list.map((v,i)=>`<div class="between compact item"><span>${esc(v)}</span>${button(v.startsWith('停用')?'启用':'停用',`toggleItem('${type}',${i})`)}</div>`).join('')}<div class="row compact" style="margin-top:15px"><input class="grow" title="${title}" maxlength="32" id="${type}" placeholder="${type==='loc'?'楼宇 / 房间':'类别名称'}">${button('新增',`addItem('${type}')`)}</div></div>`;
+ return '<p class="muted">当前校区为主校区。停用资料将退出候选列表，历史工单保留原名称。</p><div class="grid">'+group(places,'loc','楼宇与房间')+group(cats,'kind','维修类别')+'</div>'+actions(button('用户与角色','go(9)'))
+}
+function toggleItem(k,index){let l=k==='loc'?places:cats;l[index]=l[index].startsWith('停用 · ')?l[index].slice(5):'停用 · '+l[index];flash='资料状态已更新。';render()}
+function addItem(k){let l=k==='loc'?places:cats,v=val(k);if(k==='loc'){let a=v.split('/').map(x=>x.trim());if(a.length!==2||a.some(x=>!x))return fail('请按“楼宇 / 房间”格式填写。',k);v=a.join(' / ')}if(!v||v.startsWith('停用')||l.some(x=>x.replace(/^停用 · /,'')===v))return fail('名称为空、无效或已经存在。',k);l.push(v);flash='已新增资料。';render()}
+function inbox(){const list=msgs.map((m,j)=>({...m,j})).filter(m=>m.to===user);
+ return !list.length?blank('暂无通知','与当前账号有关的业务提醒将出现在这里。'):list.map(m=>`<div class="item between"><div><div class="row"><b>${m.id}　${m.act}</b><span class="tag">${m.read?'已读':'未读'}</span></div><p class="muted">${m.stamp}　${m.state}</p></div>${button('查看工单','openNote('+m.j+')')}</div>`).join('')
+}
+function openNote(j){let m=msgs[j];if(!m||m.to!==user)return;m.read=true;current=m.id;let t=get();if(!can(t)){render();html('err','<div class="alert">该任务已不在当前权限范围内。</div>');return}if(user==='d'&&!['待受理','待派工'].includes(t.state)){render();document.querySelector('main').innerHTML='<div class="crumb">后勤管理员工作台　/　工单详情</div>'+header(t)+historyView(t)+results(t)+button('返回通知','go(12)');return}go(user==='d'?5:rolekey[user]==='w'?7:3)}
+function seed(level=1,redo=false){
+ let t=newTicket();tickets.push(t);user='s';event(t,'待受理','提交报修','d',t.desc);
+ if(level<2)return;user='d';event(t,'待派工','受理工单');
+ if(level<3)return;t.worker='a';t.rounds.push({worker:'a',ended:false});event(t,'待接单','人工派工','a','第 1 轮 · 维修甲');
+ if(level<4)return;user='a';event(t,'维修中','接单');
+ if(level<5)return;t.rounds.at(-1).ended=true;t.done.push({worker:'a',round:1,result:'更换故障灯管并通电检查',material:'灯管 × 1 支',cost:18,pics:['demo']});t.worker='';event(t,'待验收','提交完工','s','已更换灯管');
+ if(redo){user='s';t.reworks++;event(t,'待派工','申请返修','d','靠窗一排灯光仍有闪烁');return}
+ if(level>=6){user='s';event(t,'待评价','确认验收')}
+}
+function exampleBatch(){
+ seed(5,true);let a=tickets[0];user='d';a.rounds.push({worker:'b',ended:true});event(a,'待接单','改派工单','b','第 2 轮 · 维修乙');user='b';event(a,'维修中','接单');a.done.push({worker:'b',round:2,result:'复查后更换接线端子',material:'接线端子 × 2 个',cost:3,pics:['demo']});event(a,'待验收','提交完工','s','已更换接线端子');user='s';event(a,'待评价','确认验收');a.rating={stars:4,note:'再次处理后照明恢复。'};event(a,'已关闭','提交评价','','4 星');
+ for(let j=2;j<=5;j++){let t=newTicket('s','BX-00'+j);t.kind=['','照明','门窗','给排水','照明','门窗'][j];t.loc=j%2===0?places[1]:places[2];t.desc=['','','教室窗锁松动','水龙头滴水','灯光闪烁','门把手松动'][j];tickets.push(t);user='s';event(t,'待受理','提交报修','d',t.desc);
+ if(j===2){user='d';event(t,'待派工','受理工单');t.rounds.push({worker:'b',ended:true});event(t,'待接单','人工派工','b');user='b';event(t,'维修中','接单');t.done.push({worker:'b',round:1,result:'紧固窗锁',material:'无用料',cost:0,pics:['demo']});event(t,'待验收','提交完工','s');user='s';event(t,'待评价','确认验收');t.rating={stars:5,note:'已修好'};event(t,'已关闭','提交评价','','5 星')}
+ if(j===3)event(t,'已撤销','撤销申请','d','重复报修')
+ }
+}
+function preset(k){
+ if(!k)return;
+ Object.assign(identities,structuredClone(defaultIds));Object.keys(identities).filter(k=>!defaultIds[k]).forEach(k=>delete identities[k]);Object.assign(rolekey,defaultRoles);init();editing=false;startDate='2026-12-01';endDate='2026-12-31';
+ if(k==='stats'){exampleBatch();return setIdentity('d',6)}
+ let conf={start:[0,'s',1],review:[1,'d',5],assign:[2,'d',5],take:[3,'a',7],fix:[4,'a',8],verify:[5,'s',4],rating:[6,'s',4],redo:[5,'d',5],denied:[2,'s2',3],empty:[0,'s',2],reset:[0,'',11]}[k];
+ if(!conf)return;let [level,id,n]=conf;if(level)seed(level,k==='redo');setIdentity(id,n)
+}
+const defaultIds=structuredClone(identities),defaultRoles=structuredClone(rolekey);init();render();
+</script></body></html>
+
+
